@@ -9,8 +9,8 @@ import { Button, Input, Label } from '../ui/primitives';
 
 export function SignInView() {
   const setSession = useAuthStore((s) => s.setSession);
-  const [email, setEmail] = useState('');
-  const [password, setPassword] = useState('');
+  const [email, setEmail] = useState('admin@exportdocs.io');
+  const [password, setPassword] = useState('ExportDocs2026!');
   const [busy, setBusy] = useState(false);
 
   const handleLogin = async (e: React.FormEvent) => {
@@ -84,7 +84,14 @@ export function SignInView() {
                 <Lock className="h-3.5 w-3.5" />
                 <span>Sign In</span>
               </Button>
+              <div className="pt-2 text-center text-xs text-slate-500">
+                <span>Demo Admin: </span>
+                <span className="font-mono text-slate-700 font-medium">admin@exportdocs.io</span>
+                <span className="text-slate-400"> / </span>
+                <span className="font-mono text-slate-700 font-medium">ExportDocs2026!</span>
+              </div>
             </form>
+
           </div>
         </div>
       </div>

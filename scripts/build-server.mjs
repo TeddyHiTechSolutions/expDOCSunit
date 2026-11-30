@@ -16,7 +16,7 @@ async function buildProductionServer() {
     platform: 'node',
     target: 'node20',
     format: 'cjs',
-    external: ['vite'],
+    external: ['vite', 'node:sqlite'],
     banner: {
       js: 'var __exportDocsImportMetaUrl = require("url").pathToFileURL(__filename).href;',
     },
